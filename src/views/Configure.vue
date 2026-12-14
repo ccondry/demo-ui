@@ -9,11 +9,12 @@
       <div class="content"> 
 
         <p>
-          Use this form to choose the branding to use when you open
+          Use this form to choose the branding and options to use when you open
           <a :href="brandDemoLink" target="brand">
-            <strong>your demo website</strong>
-          </a><span v-if="hasMultichannel">,
-            as well as which multichannel system you want to demo</span>.
+            <strong>your demo website.</strong>
+          </a>
+          <!-- <span v-if="hasMultichannel">,
+            as well as which multichannel system you want to demo</span>. -->
         </p>
 
         <Loading :active="showLoading" />

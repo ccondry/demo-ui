@@ -92,7 +92,7 @@ export default {
 
   computed: {
     hasAi () {
-      return this.demo !== 'uccx' && !this.version.includes("ece")
+      return !this.version.includes("ece")
     },
     verticalId () {
       try {
