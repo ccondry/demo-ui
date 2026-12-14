@@ -11,6 +11,7 @@
           Configure
         </router-link>
       </li>
+      <!--
       <li v-if="hasUpstream">
         <Icon icon="mdi-cloud" />
         <router-link
@@ -20,6 +21,7 @@
           Upstream Works
         </router-link>
       </li>
+      -->
     </ul>
   </aside>
 </template>
